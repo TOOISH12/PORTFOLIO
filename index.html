@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rishav Ghosh | President Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #0f172a);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+        }
+
+        header h2 {
+            margin-top: 10px;
+            font-weight: 400;
+            color: #cbd5e1;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.9);
+            padding: 15px;
+            text-align: center;
+            backdrop-filter: blur(8px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about p {
+            text-align: center;
+            line-height: 1.7;
+            color: #cbd5e1;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            background: #334155;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #38bdf8;
+            color: black;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .contact a:hover {
+            background: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Rishav Ghosh</h1>
+    <h2>I AM THE PRESIDENT</h2>
+</header>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am Rishav Ghosh — a visionary leader, AI-powered engineer, and strategic thinker.
+        I build intelligent systems, solve complex problems, and lead innovation with clarity and purpose.
+        Technology is my instrument. Leadership is my identity.
+    </p>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>AI Automation System</h3>
+            <p>Designed and implemented intelligent workflow automation powered by machine learning models.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Smart IoT Dashboard</h3>
+            <p>Built real-time sensor monitoring and control system using ESP32 and web technologies.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Material Deduplication Engine</h3>
+            <p>Developed a Form-Fit-Function based grouping system for intelligent inventory classification.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Let’s build something powerful together.</p>
+    <a href="mailto:rishav@example.com">Email Me</a>
+</section>
+
+<footer>
+    © 2026 Rishav Ghosh | President Portfolio | All Rights Reserved
+</footer>
+
+</body>
+</html>
